@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://cold-night-2bcb.takderakhteshahr.workers.dev/sitemap.xml
+Sitemap: https://khadamatfaniyasin.ir/sitemap.xml
